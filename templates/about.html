@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+
+{% block title %}About - Loop Art Studio{% endblock %}
+
+{% block content %}
+<!-- About Section with craft background -->
+<section class="about-hero">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <p>
+                    Hi! I'm Shallal, an artist, art therapist, and creative educator. I believe that connecting with others and facilitating creative experiences is my mission in life.
+                </p>
+                <p>
+                    My favourite quote is "There is no right or wrong in art" and I love to provide opportunities of exploration of stimulating & exciting materials to see what they come up with. I deeply believe that holding a supported and safe space can transform the creative journey into a magical experience.
+                </p>
+                <p>
+                    My background in Art Therapy has deeply shaped the way I teach and interact with art making. I value the creative process over the product, and take care to engage each individual.
+                </p>
+                <p>
+                    I love experimenting with colour mixing, new textures, unusual painting tools, and unexplored compositions. I work with acrylics, collage, drawing, and painting — and I'm passionate about helping others discover the joy and calm that creativity brings.
+                </p>
+                <p>
+                    Loop is all about fun, hands-on and personalised-led creativity!
+                </p>
+                <p class="mt-4">
+                    <a href="https://www.instagram.com/shallal_b" target="_blank" class="instagram-link">
+                        @shallal_b
+                    </a>
+                </p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="about-photo-frame">
+                    <img src="{{ url_for('static', filename='images/shallal.jpeg') }}" alt="Shallal">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What to Expect Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h2 class="section-title mb-4">What to Expect in My Classes</h2>
+                <p class="lead mb-4">
+                    Every session is designed to be a safe, supportive space where children can explore,
+                    experiment, and express themselves freely.
+                </p>
+            </div>
+        </div>
+        <div class="row g-4 mt-3">
+            <div class="col-md-4">
+                <div class="text-center">
+                    <h4>Process Over Product</h4>
+                    <p>We focus on the joy of creating, not just the final result. Every mark, every colour choice matters.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="text-center">
+                    <h4>Open-Ended Materials</h4>
+                    <p>Children explore a variety of materials — acrylics, collage, unusual textures — to spark their imagination.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="text-center">
+                    <h4>No Right or Wrong</h4>
+                    <p>Everyone can contribute their own stories, experiences, and creativity. All ideas are welcome!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h2 class="section-title text-center mb-4">Get in Touch</h2>
+                <p class="lead text-center mb-4">
+                    Interested in classes or have questions? I'd love to hear from you!
+                </p>
+
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                                {{ message }}
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+                <form method="POST" action="{{ url_for('contact') }}" class="contact-form">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="subject" name="subject" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </div>
+                </form>
+
+                <div class="contact-info text-center mt-5">
+                    <p class="mb-2">
+                        <strong>Email:</strong> <a href="mailto:shallal.bader@gmail.com">shallal.bader@gmail.com</a>
+                    </p>
+                    <p class="mb-2">
+                        <strong>Instagram:</strong> <a href="https://www.instagram.com/shallal_b" target="_blank">@shallal_b</a>
+                    </p>
+                    <p class="mb-0">
+                        <strong>Location:</strong> Milano, Italy
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

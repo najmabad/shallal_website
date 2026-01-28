@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+
+{% block title %}Workshops - Loop Art Studio{% endblock %}
+
+{% block content %}
+<!-- Workshops Header -->
+<section class="page-header py-5">
+    <div class="container text-center">
+        <h1>Workshops in Milan</h1>
+        <p class="lead">Creative workshops and art experiences</p>
+    </div>
+</section>
+
+<!-- Workshops Offered in Milan -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- Art and English -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm class-card">
+                    <div class="placeholder-box" style="height: 250px;">
+                        <span>Art & English</span>
+                    </div>
+                    <div class="card-body p-4">
+                        <span class="badge bg-primary mb-3">For Kids</span>
+                        <h3 class="card-title">Art and English</h3>
+                        <p class="card-text lead">Learn English while doing something fun!</p>
+                        <p class="card-text">
+                            A unique creative experience where children explore painting, drawing, and mixed media
+                            while practicing English in a supportive environment. Perfect for kids who want to
+                            learn a new language through hands-on creativity.
+                        </p>
+                        <ul class="mb-4">
+                            <li>Learn art vocabulary in English</li>
+                            <li>Express creativity while building language skills</li>
+                            <li>Fun, engaging, and interactive sessions</li>
+                            <li>One-on-one guidance for every child</li>
+                            <li>Individual attention in a cozy setting</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Creative Workshops for Tourists -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm class-card">
+                    <div class="placeholder-box" style="height: 250px;">
+                        <span>Tourists Workshop</span>
+                    </div>
+                    <div class="card-body p-4">
+                        <span class="badge bg-primary mb-3">For Tourists</span>
+                        <h3 class="card-title">Make your own souvenir to take home!</h3>
+                        <p class="card-text lead">Make your own souvenir to take home!</p>
+                        <p class="card-text">
+                            A hands-on creative experience in English for visitors to Milan. Create a unique,
+                            personal artwork as a memorable souvenir of your trip. No art experience needed —
+                            just bring your curiosity and creativity!
+                        </p>
+                        <ul class="mb-4">
+                            <li>Workshop conducted entirely in English</li>
+                            <li>Create a unique handmade souvenir</li>
+                            <li>All materials provided</li>
+                            <li>Perfect for individuals, couples, or groups</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Book a Workshop</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h2 class="section-title text-center mb-4">Get in Touch</h2>
+                <p class="lead text-center mb-4">
+                    Interested in a workshop? I'd love to hear from you!
+                </p>
+
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                                {{ message }}
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+                <form method="POST" action="{{ url_for('contact') }}" class="contact-form">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="subject" name="subject" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </div>
+                </form>
+
+                <div class="contact-info text-center mt-5">
+                    <p class="mb-2">
+                        <strong>Email:</strong> <a href="mailto:shallal.bader@gmail.com">shallal.bader@gmail.com</a>
+                    </p>
+                    <p class="mb-2">
+                        <strong>Instagram:</strong> <a href="https://www.instagram.com/shallal_b" target="_blank">@shallal_b</a>
+                    </p>
+                    <p class="mb-0">
+                        <strong>Location:</strong> Milano, Italy
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

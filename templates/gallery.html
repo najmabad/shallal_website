@@ -1,0 +1,433 @@
+{% extends "base.html" %}
+
+{% block title %}Gallery - Loop Art Studio{% endblock %}
+
+{% block content %}
+<!-- Gallery Header -->
+<section class="page-header py-5">
+    <div class="container text-center">
+        <h1>Workshops Gallery</h1>
+        <p class="lead">A collection of creative experiences from workshops and classes</p>
+    </div>
+</section>
+
+<!-- Young Children 0-5 Workshop Section -->
+<section class="gallery-fullscreen-section">
+    <div id="carousel-0-5" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/kids1.jpeg') }}" alt="Kids Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Young Children</h2>
+                        <p>Creative exploration for little ones aged 0-5 years old</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/kids3.jpeg') }}" alt="Kids Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Young Children</h2>
+                        <p>Creative exploration for little ones aged 0-5 years old</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/kids4.jpeg') }}" alt="Kids Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Young Children</h2>
+                        <p>Creative exploration for little ones aged 0-5 years old</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100" style="background-color: #5B4B8A;">
+                    <img src="{{ url_for('static', filename='images/kids5.jpeg') }}" alt="Kids Art Workshop" class="h-100 w-100" style="object-fit: contain;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Young Children</h2>
+                        <p>Creative exploration for little ones aged 0-5 years old</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/kids7.jpeg') }}" alt="Kids Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Young Children</h2>
+                        <p>Creative exploration for little ones aged 0-5 years old</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-0-5" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-0-5" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Primary School Workshop Section -->
+<section class="gallery-fullscreen-section">
+    <div id="carousel-primary" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary1.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary2.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary3.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary4.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100" style="background-color: #5B4B8A;">
+                    <img src="{{ url_for('static', filename='images/primary7.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: contain;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary8.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary9.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary10.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary11.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary12.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary13.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary14.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary15.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary16.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/primary18.jpeg') }}" alt="Primary School Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Workshops for Primary School</h2>
+                        <p>Hands-on creative sessions for primary school children</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-primary" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-primary" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Teenagers Workshop Section -->
+<section class="gallery-fullscreen-section">
+    <div id="carousel-teens" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/teens1.jpeg') }}" alt="Teen Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Teen Art Workshops</h2>
+                        <p>Creative expression and skill-building for teenagers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/teens.jpeg') }}" alt="Teen Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Teen Art Workshops</h2>
+                        <p>Creative expression and skill-building for teenagers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/teens2.jpeg') }}" alt="Teen Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Teen Art Workshops</h2>
+                        <p>Creative expression and skill-building for teenagers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100" style="background-color: #5B4B8A;">
+                    <img src="{{ url_for('static', filename='images/teens5.jpeg') }}" alt="Teen Art Workshop" class="h-100 w-100" style="object-fit: contain;">
+                    <div class="gallery-overlay">
+                        <h2>Teen Art Workshops</h2>
+                        <p>Creative expression and skill-building for teenagers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100" style="background-color: #5B4B8A;">
+                    <img src="{{ url_for('static', filename='images/teens6.jpeg') }}" alt="Teen Art Workshop" class="h-100 w-100" style="object-fit: contain;">
+                    <div class="gallery-overlay">
+                        <h2>Teen Art Workshops</h2>
+                        <p>Creative expression and skill-building for teenagers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/teens8.jpeg') }}" alt="Teen Art Workshop" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Teen Art Workshops</h2>
+                        <p>Creative expression and skill-building for teenagers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-teens" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-teens" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Adults Workshop Section -->
+<section class="gallery-fullscreen-section">
+    <div id="carousel-adults" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/adult1.jpeg') }}" alt="Adult Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Classes for Adults</h2>
+                        <p>Painting classes and creative exploration for adults</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/adult4.jpeg') }}" alt="Adult Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Classes for Adults</h2>
+                        <p>Painting classes and creative exploration for adults</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/adults5.jpeg') }}" alt="Adult Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Classes for Adults</h2>
+                        <p>Painting classes and creative exploration for adults</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-adults" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-adults" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Art Therapy Workshop Section -->
+<section class="gallery-fullscreen-section">
+    <div id="carousel-therapy" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/arttherapy1.jpeg') }}" alt="Art Therapy Session" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Therapy Groups</h2>
+                        <p>Sessions focused on self-discovery and creative engagement</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/arttherapy2.jpeg') }}" alt="Art Therapy Session" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Therapy Groups</h2>
+                        <p>Sessions focused on self-discovery and creative engagement</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/arttherapy3.jpeg') }}" alt="Art Therapy Session" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Art Therapy Groups</h2>
+                        <p>Sessions focused on self-discovery and creative engagement</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-therapy" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-therapy" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Online Classes Workshop Section -->
+<section class="gallery-fullscreen-section">
+    <div id="carousel-online" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/online1.jpeg') }}" alt="Online Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Online Art Classes</h2>
+                        <p>Creative workshops facilitated online from anywhere</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/online6.jpeg') }}" alt="Online Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Online Art Classes</h2>
+                        <p>Creative workshops facilitated online from anywhere</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/online7.jpeg') }}" alt="Online Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Online Art Classes</h2>
+                        <p>Creative workshops facilitated online from anywhere</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item h-100">
+                <div class="gallery-slide-content h-100">
+                    <img src="{{ url_for('static', filename='images/online10.jpeg') }}" alt="Online Art Class" class="h-100 w-100" style="object-fit: cover;">
+                    <div class="gallery-overlay">
+                        <h2>Online Art Classes</h2>
+                        <p>Creative workshops facilitated online from anywhere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-online" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-online" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+{% endblock %}
