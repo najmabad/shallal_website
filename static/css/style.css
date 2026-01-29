@@ -744,3 +744,92 @@ footer p {
         right: 15px;
     }
 }
+
+/* Homepage Features Section */
+.features-section {
+    background-color: var(--white);
+}
+
+.feature-item {
+    padding: 2rem 1rem;
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--purple) 0%, #7B6BAA 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: var(--white);
+}
+
+.feature-item h4 {
+    color: var(--purple);
+    font-family: 'Quicksand', sans-serif;
+    margin-bottom: 0.75rem;
+}
+
+.feature-item p {
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+/* Workshop Preview Cards */
+.workshops-preview {
+    background-color: var(--off-white);
+}
+
+.workshop-preview-card {
+    border: none;
+    border-radius: 20px;
+    background: var(--white);
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--purple);
+}
+
+.workshop-preview-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(91, 75, 138, 0.15);
+    border-left-color: var(--coral);
+}
+
+.workshop-preview-card .badge {
+    background-color: var(--lime) !important;
+    color: var(--purple);
+    font-weight: 600;
+}
+
+.workshop-preview-card .card-title {
+    color: var(--purple);
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Hero Image */
+.hero-image {
+    box-shadow: 0 10px 40px rgba(91, 75, 138, 0.2);
+}
+
+/* Testimonial Card */
+.testimonial-card {
+    border-radius: 20px;
+}
+
+/* Responsive Features */
+@media (max-width: 768px) {
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .feature-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .feature-item {
+        padding: 1.5rem 0.5rem;
+    }
+}

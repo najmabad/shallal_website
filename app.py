@@ -61,6 +61,12 @@ def labs():
     return render_template("labs.html", current_labs=current_labs)
 
 
+@app.route("/contacts")
+def contacts():
+    """Redirect old contacts URL to about page."""
+    return redirect(url_for('about') + '#contact')
+
+
 @app.route("/contact", methods=["POST"])
 def contact():
     """Handle contact form submissions."""
