@@ -34,3 +34,6 @@ instance/
 
 # Claude Code
 .claude/
+
+# Google Cloud (contains secrets)
+app.yaml

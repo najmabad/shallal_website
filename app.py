@@ -1,7 +1,19 @@
+import os
 from flask import Flask, render_template, request, flash, redirect, url_for
+from flask_mail import Mail, Message
 
 app = Flask(__name__)
-app.secret_key = 'loop-art-studio-secret-key'
+app.secret_key = os.environ.get('SECRET_KEY', 'loop-art-studio-secret-key')
+
+# Email configuration
+app.config['MAIL_SERVER'] = 'smtp.gmail.com'
+app.config['MAIL_PORT'] = 587
+app.config['MAIL_USE_TLS'] = True
+app.config['MAIL_USERNAME'] = os.environ.get('MAIL_USERNAME')
+app.config['MAIL_PASSWORD'] = os.environ.get('MAIL_PASSWORD')
+app.config['MAIL_DEFAULT_SENDER'] = os.environ.get('MAIL_USERNAME')
+
+mail = Mail(app)
 
 
 @app.route("/")
@@ -76,11 +88,33 @@ def contact():
     subject = request.form.get("subject")
     message = request.form.get("message")
 
-    # For now, just flash a success message
-    # In production, you would send an email or save to database
-    flash(f"Thank you {name}! Your message has been received. We'll get back to you soon.", "success")
+    # Only send emails in production
+    if os.environ.get('PRODUCTION'):
+        try:
+            msg = Message(
+                subject=f"Loop Art Studio: {subject}",
+                recipients=['najmabdr@gmail.com'],
+                reply_to=email,
+                body=f"""New contact form submission:
 
-    return redirect(request.referrer or url_for("home"))
+Name: {name}
+Email: {email}
+Phone: {phone}
+Subject: {subject}
+
+Message:
+{message}
+"""
+            )
+            mail.send(msg)
+            flash(f"Thank you {name}! Your message has been sent. We'll get back to you soon.", "success")
+        except Exception as e:
+            flash("Sorry, there was an error sending your message. Please try again or email us directly.", "error")
+    else:
+        # Development mode - just show success message
+        flash(f"Thank you {name}! Your message has been received. (Dev mode - email not sent)", "success")
+
+    return redirect(request.referrer or url_for("about"))
 
 
 if __name__ == "__main__":
