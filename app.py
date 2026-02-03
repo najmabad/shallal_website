@@ -16,6 +16,14 @@ app.config['MAIL_DEFAULT_SENDER'] = os.environ.get('MAIL_USERNAME')
 mail = Mail(app)
 
 
+@app.before_request
+def redirect_to_https():
+    """Redirect HTTP to HTTPS in production."""
+    if os.environ.get('PRODUCTION'):
+        if request.headers.get('X-Forwarded-Proto', 'http') != 'https':
+            return redirect(request.url.replace('http://', 'https://'), code=301)
+
+
 @app.route("/")
 def home():
     """Home page with bio section."""
